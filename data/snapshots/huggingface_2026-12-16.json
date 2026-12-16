@@ -2,10 +2,10 @@
   {
     "id": "f963e0b730662b65",
     "source": "huggingface",
-    "collected_at": "2026-12-16T04:38:07Z",
+    "collected_at": "2026-12-16T19:46:29Z",
     "title": "Qwen/Qwen3.8-27B",
     "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-    "description_en": "HuggingFace model: Qwen/Qwen3.8-27B. Pipeline: image-text-to-text. Downloads: 3,544,406.",
+    "description_en": "HuggingFace model: Qwen/Qwen3.8-27B. Pipeline: image-text-to-text. Downloads: 3,226,837.",
     "description_zh": "",
     "keywords": [],
     "track": "unknown",
@@ -23,8 +23,8 @@
     "feedback_note": "",
     "sourcing_synced": false,
     "metrics": {
-      "downloads": 3544406,
-      "likes": 21552,
+      "downloads": 3226837,
+      "likes": 21562,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
